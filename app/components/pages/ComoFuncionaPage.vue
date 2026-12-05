@@ -138,11 +138,23 @@ const content = {
       },
       {
         q: '¿Puedo cancelar la visita?',
-        a: 'Sí, no hay ningún problema en cancelar la visita con anterioridad. Si cancelas la primera visita con menos de 24 horas, te la reprogramaremos una vez. Si cancelas dos veces con menos de 24 horas, se descontará del bono el ajuste realizado. Muchas veces tenemos lista de espera y cada cancelación es una oportunidad perdida para ayudar a otra persona.',
+        a: 'Sí. Puedes cambiar o cancelar tu cita sin coste hasta 3 horas antes, por WhatsApp o por teléfono. Si avisas con menos de 3 horas o no te presentas, se cobrará el importe de la visita. A menudo hay lista de espera, y avisar a tiempo nos permite dar ese hueco a otra persona.',
       },
       {
         q: '¿Necesito cita previa para acudir al centro?',
         a: 'Sí, nuestro centro funciona con cita previa, ya sea para la primera visita o una sesión de ajuste normal. Esto nos ayuda a planificar cada paciente y poder darte una mejor atención.',
+      },
+      {
+        q: '¿Tenéis horario para quien trabaja?',
+        a: 'Sí. De martes a jueves atendemos de 9 a 13 h y de 15 a 20 h. Los ajustes de seguimiento duran entre 15 y 20 minutos, así que caben antes o después de la jornada.',
+      },
+      {
+        q: '¿Lo cubre mi seguro médico?',
+        a: 'La sanidad pública no cubre la quiropráctica y la mayoría de seguros privados tampoco, aunque algunas pólizas de reembolso devuelven parte. Te damos factura para que la presentes. No necesitas derivación médica para venir.',
+      },
+      {
+        q: '¿Dónde aparco y cómo llego?',
+        a: 'Estamos en Carrer dels Vivons, 29, bajo izquierda (Russafa). En coche, lo más cómodo es el parking del Mercado de Russafa; en la calle hay zona azul y naranja. En metro, Xàtiva y Colón quedan a 8-10 minutos andando.',
       },
     ],
   },
@@ -214,11 +226,23 @@ const content = {
       },
       {
         q: 'Can I cancel my visit?',
-        a: "Yes, there's no problem canceling your visit ahead of time. If you cancel your first visit with less than 24 hours' notice, we'll reschedule it once. If you cancel twice with less than 24 hours' notice, the adjustment will be deducted from your package. We often have a waiting list, and every cancellation is a missed opportunity to help someone else.",
+        a: "Yes. You can change or cancel your appointment free of charge up to 3 hours before, by WhatsApp or phone. With less than 3 hours' notice, or if you don't show up, the visit will be charged. We often have a waiting list, and letting us know in time means we can give that slot to someone else.",
       },
       {
         q: 'Do I need an appointment to visit the center?',
         a: 'Yes, our center works by appointment, whether for the first visit or a regular adjustment session. This helps us plan for each patient and give you better care.',
+      },
+      {
+        q: 'Do you have hours for people who work?',
+        a: 'Yes. Tuesday to Thursday we see patients from 9:00 to 13:00 and from 15:00 to 20:00. Follow-up adjustments take 15 to 20 minutes, so they fit before or after work.',
+      },
+      {
+        q: 'Does my health insurance cover it?',
+        a: "Spain's public health system doesn't cover chiropractic and most private insurers don't either, although some reimbursement policies pay part of it back. We give you an invoice to submit. You don't need a doctor's referral.",
+      },
+      {
+        q: 'Where can I park and how do I get there?',
+        a: "We're at Carrer dels Vivons 29, ground floor left (Russafa). By car, the Russafa Market car park is the easiest; on-street parking is blue and orange zone. By metro, Xàtiva and Colón are an 8-10 minute walk.",
       },
     ],
   },
