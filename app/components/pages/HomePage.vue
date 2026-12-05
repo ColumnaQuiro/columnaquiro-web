@@ -28,10 +28,17 @@ const seoText = {
   // 1.7% of the time. The old title said the brand and the category and
   // nothing a searcher could compare on; this one leads with the query, then
   // the two facts the listing competes on -- the price and the rating.
+  //
+  // Dec 2026: that title ran past 60 characters, so fitTitle() dropped the
+  // brand, and "centro quiropráctico" left both the title and the H1. From
+  // November the home fell to page 2 for "centro quiropractico valencia" and
+  // "quiropractico valencia". The title is back to the category and the brand;
+  // the price moves to the start of the description, inside the 160
+  // characters fitDescription() keeps.
   es: {
-    title: 'Quiropráctico en Valencia · Primera visita 70 € | ColumnaQuiro',
+    title: 'Centro Quiropráctico en Valencia | ColumnaQuiro',
     description:
-      'Centro quiropráctico en Russafa / L\'Eixample, València. Quiroprácticas tituladas, 4,9 sobre 5 en Google con más de 150 reseñas. Primera visita 70 € con evaluación completa y primer ajuste. Reserva online.',
+      'Centro quiropráctico en Russafa / L\'Eixample, València. Primera visita 70 € con evaluación y primer ajuste. 4,9 en Google con más de 150 reseñas.',
   },
   en: {
     title: 'English-speaking Chiropractor in Valencia · First visit €70 | ColumnaQuiro',
@@ -47,7 +54,7 @@ useSeo({
 const content = {
   es: {
     eyebrow: 'Centro quiropráctico · Russafa / L\'Eixample, València',
-    heroTitle: 'Quiropráctico en Valencia: vuelve a moverte sin dolor',
+    heroTitle: 'Centro quiropráctico en Valencia: vuelve a moverte sin dolor',
     heroSubtitle: '',
     heroBody:
       'Quiroprácticas tituladas en el centro de València. Primera visita 70 €: evaluación completa, primer ajuste y plan de cuidado personalizado.',
