@@ -103,8 +103,9 @@ export function siteGraphJsonLd(locale: Locale) {
         geo: { '@type': 'GeoCoordinates', latitude: clinicSchema.latitude, longitude: clinicSchema.longitude },
         hasMap: clinicSchema.mapsUrl,
         openingHoursSpecification: [
-          { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday'], opens: '09:00', closes: '13:00' },
-          { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday'], opens: '15:00', closes: '20:00' },
+          { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '15:00', closes: '20:00' },
+          { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday'], opens: '09:00', closes: '14:00' },
+          { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Wednesday', 'Thursday'], opens: '09:30', closes: '13:00' },
         ],
         // The clinic sits on the Russafa / L'Eixample boundary; the two
         // neighbourhood pages target exactly these places.

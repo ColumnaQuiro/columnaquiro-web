@@ -47,10 +47,10 @@ export interface ScheduleRow {
 }
 
 export const schedule: ScheduleRow[] = [
-  { dayKey: 'lunes', hours: null },
-  { dayKey: 'martes', hours: '09:00 - 13:00 | 15:00 - 20:00' },
-  { dayKey: 'miercoles', hours: '09:00 - 13:00 | 15:00 - 20:00' },
-  { dayKey: 'jueves', hours: '09:00 - 13:00 | 15:00 - 20:00' },
+  { dayKey: 'lunes', hours: '15:00 - 20:00' },
+  { dayKey: 'martes', hours: '09:00 - 14:00 | 15:00 - 20:00' },
+  { dayKey: 'miercoles', hours: '09:30 - 13:00 | 15:00 - 20:00' },
+  { dayKey: 'jueves', hours: '09:30 - 13:00 | 15:00 - 20:00' },
   { dayKey: 'viernes', hours: null },
   { dayKey: 'finde', hours: null },
 ]
