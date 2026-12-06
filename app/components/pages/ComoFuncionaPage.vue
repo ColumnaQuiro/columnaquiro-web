@@ -146,7 +146,7 @@ const content = {
       },
       {
         q: '¿Tenéis horario para quien trabaja?',
-        a: 'Sí. De martes a jueves atendemos de 9 a 13 h y de 15 a 20 h. Los ajustes de seguimiento duran entre 15 y 20 minutos, así que caben antes o después de la jornada.',
+        a: 'Sí. De lunes a jueves atendemos por la tarde hasta las 20 h, y martes, miércoles y jueves también por la mañana. Los ajustes de seguimiento duran entre 15 y 20 minutos, así que caben antes o después de la jornada.',
       },
       {
         q: '¿Lo cubre mi seguro médico?',
@@ -234,7 +234,7 @@ const content = {
       },
       {
         q: 'Do you have hours for people who work?',
-        a: 'Yes. Tuesday to Thursday we see patients from 9:00 to 13:00 and from 15:00 to 20:00. Follow-up adjustments take 15 to 20 minutes, so they fit before or after work.',
+        a: 'Yes. Monday to Thursday we see patients in the afternoon until 20:00, and Tuesday to Thursday in the morning too. Follow-up adjustments take 15 to 20 minutes, so they fit before or after work.',
       },
       {
         q: 'Does my health insurance cover it?',

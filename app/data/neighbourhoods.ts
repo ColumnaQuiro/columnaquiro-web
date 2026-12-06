@@ -61,7 +61,7 @@ export const neighbourhoods: Record<NeighbourhoodId, Neighbourhood> = {
         'A pie: unos minutos desde el Mercado de Ruzafa y desde la calle de Cuba.',
         'En coche: el parking del Mercado de Ruzafa es el que recomendamos a quien viene de fuera del barrio.',
         'En metro: la estación más cercana es Xàtiva.',
-        'Horario: martes, miércoles y jueves, de 9 a 13 h y de 15 a 20 h.',
+        'Horario: lunes de 15 a 20 h; martes de 9 a 14 h y de 15 a 20 h; miércoles y jueves de 9:30 a 13 h y de 15 a 20 h.',
       ],
       whoTitle: 'A quién atendemos en Russafa',
       who: [
@@ -115,7 +115,7 @@ export const neighbourhoods: Record<NeighbourhoodId, Neighbourhood> = {
         'On foot: a few minutes from the Ruzafa Market and from Carrer de Cuba.',
         'By car: the Ruzafa Market car park is the one we recommend to anyone coming from outside the neighbourhood.',
         'By metro: the nearest station is Xàtiva.',
-        'Hours: Tuesday to Thursday, 9 to 13 h and 15 to 20 h.',
+        'Hours: Monday 15:00 to 20:00; Tuesday 9:00 to 14:00 and 15:00 to 20:00; Wednesday and Thursday 9:30 to 13:00 and 15:00 to 20:00.',
       ],
       whoTitle: 'Who we see in Russafa',
       who: [
@@ -175,7 +175,7 @@ export const neighbourhoods: Record<NeighbourhoodId, Neighbourhood> = {
         'Pla del Remei y Gran Via: un paseo corto cruzando hacia Russafa.',
         'Ciutat Vella y Extramurs: andando o en metro hasta Xàtiva, la estación más cercana.',
         'En coche: el parking del Mercado de Ruzafa.',
-        'Horario: martes, miércoles y jueves, de 9 a 13 h y de 15 a 20 h.',
+        'Horario: lunes de 15 a 20 h; martes de 9 a 14 h y de 15 a 20 h; miércoles y jueves de 9:30 a 13 h y de 15 a 20 h.',
       ],
       whoTitle: "Lo que más vemos en consulta desde L'Eixample",
       who: [
@@ -197,7 +197,7 @@ export const neighbourhoods: Record<NeighbourhoodId, Neighbourhood> = {
       faqs: [
         {
           q: '¿Tenéis horario para quien trabaja en el centro?',
-          a: 'Sí. De martes a jueves atendemos hasta las 20 h, y los ajustes de seguimiento duran 15 a 20 minutos, así que caben antes o después de la jornada.',
+          a: 'Sí. De lunes a jueves atendemos hasta las 20 h, y los ajustes de seguimiento duran 15 a 20 minutos, así que caben antes o después de la jornada.',
         },
         {
           q: '¿Lo cubre mi seguro médico?',
@@ -233,7 +233,7 @@ export const neighbourhoods: Record<NeighbourhoodId, Neighbourhood> = {
         'Pla del Remei and Gran Via: a short walk across into Russafa.',
         'Ciutat Vella and Extramurs: on foot, or by metro to Xàtiva, the nearest station.',
         'By car: the Ruzafa Market car park.',
-        'Hours: Tuesday to Thursday, 9 to 13 h and 15 to 20 h.',
+        'Hours: Monday 15:00 to 20:00; Tuesday 9:00 to 14:00 and 15:00 to 20:00; Wednesday and Thursday 9:30 to 13:00 and 15:00 to 20:00.',
       ],
       whoTitle: "What we see most from L'Eixample",
       who: [
@@ -255,7 +255,7 @@ export const neighbourhoods: Record<NeighbourhoodId, Neighbourhood> = {
       faqs: [
         {
           q: 'Do you have hours for people who work in the centre?',
-          a: 'Yes. Tuesday to Thursday we see patients until 20:00, and follow-up adjustments take 15 to 20 minutes, so they fit before or after work.',
+          a: 'Yes. Monday to Thursday we see patients until 20:00, and follow-up adjustments take 15 to 20 minutes, so they fit before or after work.',
         },
         {
           q: 'Does my health insurance cover it?',

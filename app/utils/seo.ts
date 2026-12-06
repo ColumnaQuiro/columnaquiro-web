@@ -27,5 +27,5 @@ export const clinicSchema = {
     'https://www.instagram.com/columnaquiro/',
     'https://www.facebook.com/profile.php?id=100089673685339',
   ],
-  openingHours: ['Tu 09:00-13:00', 'Tu 15:00-20:00', 'We 09:00-13:00', 'We 15:00-20:00', 'Th 09:00-13:00', 'Th 15:00-20:00'],
+  openingHours: ['Mo 15:00-20:00', 'Tu 09:00-14:00', 'Tu 15:00-20:00', 'We 09:30-13:00', 'We 15:00-20:00', 'Th 09:30-13:00', 'Th 15:00-20:00'],
 }

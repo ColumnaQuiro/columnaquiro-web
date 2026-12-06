@@ -62,7 +62,7 @@ const content = {
       },
       {
         q: '¿Qué días abrís?',
-        a: 'Atendemos martes, miércoles y jueves, de 09:00 a 13:00 y de 15:00 a 20:00. Si no encuentras hueco, escríbenos por WhatsApp o llámanos.',
+        a: 'Atendemos lunes de 15 a 20 h; martes de 9 a 14 h y de 15 a 20 h; miércoles y jueves de 9:30 a 13 h y de 15 a 20 h. Si no encuentras hueco, escríbenos por WhatsApp o llámanos.',
       },
     ],
   },
@@ -93,7 +93,7 @@ const content = {
       },
       {
         q: 'Which days are you open?',
-        a: 'We are open Tuesday, Wednesday and Thursday, from 09:00 to 13:00 and from 15:00 to 20:00. If you cannot find a slot, message us on WhatsApp or give us a call.',
+        a: 'We are open Monday 15:00 to 20:00; Tuesday 9:00 to 14:00 and 15:00 to 20:00; Wednesday and Thursday 9:30 to 13:00 and 15:00 to 20:00. If you cannot find a slot, message us on WhatsApp or give us a call.',
       },
     ],
   },
