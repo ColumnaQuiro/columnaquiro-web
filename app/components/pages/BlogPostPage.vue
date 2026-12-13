@@ -106,6 +106,12 @@ const GENTLE_POSTS = new Set([
 ])
 const gentleOffer = computed(() => (post.value ? GENTLE_POSTS.has(post.value.slug) : false))
 
+const clinicLink = computed(() =>
+  locale.value === 'es'
+    ? { before: 'Atiende en', anchor: 'ColumnaQuiro, centro quiropráctico en Valencia', after: ' (Russafa / L\'Eixample).', to: '/' }
+    : { before: 'Sees patients at', anchor: 'ColumnaQuiro, a chiropractic clinic in Valencia', after: ' (Russafa / L\'Eixample).', to: '/en/' },
+)
+
 // Credentials shown under the byline. Health content is judged on who wrote
 // it; a name alone says nothing, and the bio page is one click too far for
 // most readers.
@@ -194,6 +200,14 @@ function formatDate(iso: string) {
         >
         <span v-else class="font-semibold text-forest">{{ post.author }}</span>
         <p v-if="authorInfo" class="mt-0.5 text-sm text-slate">{{ authorInfo.text }}</p>
+        <!-- The blog brings almost all of the organic traffic, and until Dec
+             2026 not one post linked to the home, the page meant to rank for
+             "quiropractico valencia". One descriptive link per post. -->
+        <p class="mt-1 text-sm text-slate">
+          {{ clinicLink.before }}
+          <NuxtLink :to="clinicLink.to" class="font-medium text-forest underline">{{ clinicLink.anchor }}</NuxtLink
+          >{{ clinicLink.after }}
+        </p>
       </div>
     </div>
 
