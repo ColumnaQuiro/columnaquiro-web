@@ -7,16 +7,22 @@ import PageHero from '@/components/ui/PageHero.vue'
 
 const { locale } = useAppI18n()
 
+// Search Console, Sep-Dec 2026: this page and the home both showed for
+// "quiropractico valencia", "centro quiropractico valencia" and
+// "quiropráctica valencia"; this one at position ~50 with no clicks, the home
+// at 7-19. Two pages with the same title split the signals, so this one now
+// answers what it is really about -- what the clinic looks like inside --
+// and points to the home for the head term.
 const seoText = {
   es: {
-    title: 'Nuestro centro quiropráctico en Valencia | ColumnaQuiro',
+    title: 'Instalaciones: así es la clínica por dentro | ColumnaQuiro',
     description:
-      'Descubre el interior de nuestro centro quiropráctico en Valencia: sala de espera, sala de primera visita, sala de ajustes y panel de testimonios.',
+      'Fotos de nuestras instalaciones en Carrer dels Vivons 29 (Russafa / L\'Eixample): sala de espera, sala de primera visita y salas de ajuste privadas.',
   },
   en: {
-    title: 'Our Chiropractic Center in Valencia | ColumnaQuiro',
+    title: 'Our Clinic Inside: Rooms and Facilities | ColumnaQuiro',
     description:
-      'Discover inside our chiropractic center in Valencia: the waiting room, first-visit room, adjustment room, and testimonial panel.',
+      'Photos of our clinic at Carrer dels Vivons 29 (Russafa / L\'Eixample): the waiting room, first-visit room, private adjustment rooms and testimonial panel.',
   },
 }
 useSeo({
@@ -26,8 +32,10 @@ useSeo({
 
 const content = {
   es: {
-    eyebrow: 'Descubre nuestro centro quiropráctico',
-    title: 'Nuestro centro quiropráctico en Valencia',
+    eyebrow: 'Nuestras instalaciones',
+    title: 'Así es nuestra clínica por dentro',
+    homeLead: 'Antes de tu primera visita, conoce las salas donde te atenderemos. Si buscas el precio, el horario o cómo reservar, lo tienes todo en la página de',
+    homeAnchor: 'ColumnaQuiro, centro quiropráctico en Valencia',
     intro:
       'En nuestro centro, entendemos que cada persona es única, y tus necesidades de salud también lo son. Estamos aquí para guiarte en tu viaje hacia el bienestar y ayudarte a alcanzar tu máximo potencial de salud. Si estás buscando una solución natural y efectiva para tus problemas de salud, ¡has venido al lugar correcto!',
     button: 'Reserva tu visita',
@@ -76,8 +84,10 @@ const content = {
     ],
   },
   en: {
-    eyebrow: 'Discover our chiropractic center',
-    title: 'Our Chiropractic Center in Valencia',
+    eyebrow: 'Our facilities',
+    title: 'Our clinic, inside',
+    homeLead: 'Before your first visit, see the rooms where we will look after you. For prices, opening hours and booking, see',
+    homeAnchor: 'ColumnaQuiro, our chiropractic clinic in Valencia',
     intro:
       "At our center, we understand that each person is unique, and so are your health needs. We're here to guide you on your journey to wellness and help you achieve your maximum health potential. If you're looking for a natural and effective solution to your health problems, you've come to the right place!",
     button: 'Book your visit',
@@ -140,6 +150,11 @@ const c = computed(() => content[locale.value])
     image="/assets/images/centro-sala-ajuste-2.webp"
     image-alt="chiropractic adjustment room"
   />
+
+  <p class="mx-auto max-w-3xl px-6 pt-16 text-center text-lg text-body/80">
+    {{ c.homeLead }}
+    <NuxtLink :to="locale === 'es' ? '/' : '/en/'" class="font-semibold text-gold-dark underline">{{ c.homeAnchor }}</NuxtLink>.
+  </p>
 
   <section class="mx-auto max-w-5xl space-y-20 px-6 py-24">
     <div
