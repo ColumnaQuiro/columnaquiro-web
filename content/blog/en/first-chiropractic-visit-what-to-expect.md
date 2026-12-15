@@ -72,7 +72,7 @@ Put differently: the first visit gathers information and starts the work; the se
 
 **Where.** Carrer dels Vivons, 29, l'Eixample, 46006 València. You can [see the clinic](/en/about-us/chiropractic-valencia/) beforehand if arriving with less uncertainty helps.
 
-**When.** We see patients Tuesday, Wednesday and Thursday, 09:00–13:00 and 15:00–20:00. The clinic is closed Mondays, Fridays and weekends, which is worth factoring in — particularly if you are working around a standard week.
+**When.** We see patients Monday 15:00–20:00; Tuesday 9:00–14:00 and 15:00–20:00; Wednesday and Thursday 9:30–13:00 and 15:00–20:00. The clinic is closed on Fridays and weekends, which is worth factoring in — particularly if you are working around a standard week.
 
 **Appointment always required.** For first visits and for adjustments. It is not bureaucracy: it is what lets us hold the room and the full hour for you rather than fitting you between two other people.
 

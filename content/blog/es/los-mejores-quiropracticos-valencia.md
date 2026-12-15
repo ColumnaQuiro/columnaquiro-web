@@ -21,7 +21,7 @@ Buscar «los mejores quiroprácticos de Valencia» devuelve listas, directorios 
 | Precio | Que te digan el precio antes, por escrito, y sin obligarte a pagar un paquete de sesiones por adelantado | Primera visita 70 €; no pagas al reservar. [Detalle de precios](/blog/cuanto-cuesta-un-quiropractico/) |
 | Sesiones | Duración y si son en sala privada o compartida | 15 a 20 minutos, en sala cerrada solo para ti |
 | Idiomas | Si los necesitas | Español, inglés y francés |
-| Horario | Que encaje con tu semana | Martes a jueves, 9 a 13 h y 15 a 20 h |
+| Horario | Que encaje con tu semana | Lunes de 15 a 20 h; martes de 9 a 14 h y de 15 a 20 h; miércoles y jueves de 9:30 a 13 h y de 15 a 20 h |
 | Reseñas | Muchas, recientes y que hablen de casos concretos | 4,9 sobre 5 en Google, con más de 150 reseñas. [Léelas aquí](/resenas/) |
 | Dónde | Que puedas llegar con facilidad | Carrer dels Vivons 29, entre Russafa y L'Eixample, cerca del metro Xàtiva |
 
