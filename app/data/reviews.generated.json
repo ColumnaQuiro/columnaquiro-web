@@ -1,9 +1,17 @@
 {
-  "fetchedAt": "2026-11-16T14:35:46.691Z",
+  "fetchedAt": "2026-12-15T00:19:12.013Z",
   "source": "business-profile",
   "rating": 4.9,
-  "count": 162,
+  "count": 164,
   "reviews": [
+    {
+      "id": "AbFvOqn9AzQgX0_2BA5WaZ4hqI22pP2oN0Df2kTr0NycrWE31wgHPuRxrtKzEVB_PKe1RDWP5qqOBw",
+      "name": "Mariana",
+      "lang": "es",
+      "rating": 5,
+      "date": "2026-12-10",
+      "text": "Hice todo el tratamiento de ajuste con Natacha y sinceramente lo recomiendo a ojos cerrados! El análisis, cada ajuste y cada explicación se nota el profesionalismo, lo mejor de todo, se notan los cambios en la salud"
+    },
     {
       "id": "AbFvOqlQErgJHRXTDe60i_6xu6U1QpknGqNRKnieDJE-n5saTAdAptBsGuvKf6uasv7xW8K4-lnk",
       "name": "Yaimara",
@@ -179,14 +187,6 @@
       "rating": 5,
       "date": "2025-11-20",
       "text": "Fui por dolores de espalda constantes, insomnio y dolores de cabeza que no se me iban, después de realizar el tratamiento ya no tengo insomnio, ni dolores de cabeza y la espalda ha mejorado un 90%, realmente lo recomiendo, yo pillé el bono de 10 sesiones y me salió más rentable, además de la atención prestada por Lea, que te asesora en todo momento"
-    },
-    {
-      "id": "AbFvOqn_tLW-O9JaQskXFc2P5_dihoRIYU4r3aKYImL-l_YpQuktPv7yCqFffYdnhmMMgPCN4O_Z9w",
-      "name": "Agustí",
-      "lang": "es",
-      "rating": 5,
-      "date": "2025-10-14",
-      "text": "Trato excelente y profesional. Sentí mejoría desde las primeras visitas y ahora que he terminado el tratamiento seguiré yendo a revisiones periódicas encantado."
     },
     {
       "id": "AbFvOqnIvrSjEvQkM8F18QKwMEQlDT7eeFtgCZUwJfzGWX57VgBmCpWFsy_pip0J-gpmwr9l30Zk",
