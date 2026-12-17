@@ -72,7 +72,7 @@ Dicho de otra forma: en la primera visita recogemos información y empezamos a t
 
 **Dónde.** Carrer dels Vivons, 29, en l'Eixample, 46006 València. Puedes ver [cómo es el centro](/sobre-nosotros/centro-quiropractico-valencia/) antes de venir si te ayuda a llegar con menos incertidumbre.
 
-**Cuándo.** Atendemos martes, miércoles y jueves, de 09:00 a 13:00 y de 15:00 a 20:00. Lunes, viernes y fin de semana el centro está cerrado, así que conviene tenerlo en cuenta al planificar.
+**Cuándo.** Atendemos lunes de 15 a 20 h; martes de 9 a 14 h y de 15 a 20 h; miércoles y jueves de 9:30 a 13 h y de 15 a 20 h. Viernes y fin de semana el centro está cerrado, así que conviene tenerlo en cuenta al planificar.
 
 **Cita previa, siempre.** Tanto para la primera visita como para los ajustes. No es burocracia: es lo que permite reservarte la sala y el tiempo completo en lugar de encajarte entre dos pacientes.
 

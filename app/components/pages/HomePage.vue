@@ -60,7 +60,7 @@ const content = {
       'Quiroprácticas tituladas en el centro de València. Primera visita 70 €: evaluación completa, primer ajuste y plan de cuidado personalizado.',
     heroButton: 'Reservar primera visita · 70 €',
     heroWhatsApp: 'Escríbenos por WhatsApp',
-    heroNote: 'No pagas al reservar · Sin tarjeta · Mar–Jue 9–13 h y 15–20 h',
+    heroNote: 'No pagas al reservar · Sin tarjeta · Lun–Jue · Cita previa',
     heroTrust: [
       'Más de 5.000 pacientes',
       'Hablamos español, inglés y francés',
@@ -191,7 +191,7 @@ const content = {
       },
       {
         q: '¿Estaré solo/a en el ajuste?',
-        a: 'Muchos centros usan sala abierta con varias camillas donde van pasando de paciente en paciente. El problema es que no se focalizan en un solo paciente por lo que tienen peores resultados. En nuestro centro quiropráctico tenemos una sala para la primera visita y dos salas para ajustes. Pasamos entre 20 y 30 minutos por ajuste y paciente, siempre siendo flexibles.',
+        a: 'Muchos centros usan sala abierta con varias camillas donde van pasando de paciente en paciente. Nosotros no: tenemos una sala para la primera visita y dos salas para ajustes, así que nunca compartes sala con otro paciente. Los ajustes de seguimiento duran entre 15 y 20 minutos, y si necesitas más tiempo, lo tienes.',
       },
       {
         q: '¿Cómo es una sesión típica de quiropráctica?',
@@ -219,7 +219,7 @@ const content = {
       'Move without pain again. Qualified chiropractors in Russafa / L\'Eixample who consult in English, Spanish and French. First visit €70: full assessment, first adjustment and a care plan made for you.',
     heroButton: 'Book your first visit · €70',
     heroWhatsApp: 'Message us on WhatsApp',
-    heroNote: 'Nothing to pay when booking · No card needed · Tue–Thu 9–13 h and 15–20 h',
+    heroNote: 'Nothing to pay when booking · No card needed · Mon–Thu · By appointment',
     heroTrust: [
       'More than 5,000 patients',
       'We speak English, Spanish and French',
@@ -350,7 +350,7 @@ const content = {
       },
       {
         q: 'Will I be alone in the adjustment?',
-        a: "Many centers use an open room with several stretchers where they go from patient to patient. The problem is that they don't focus on a single patient, so they have worse outcomes. In our chiropractic center we have a room for the first visit and two rooms for adjustments. We spend between 20 and 30 minutes per adjustment and patient, always being flexible.",
+        a: "Many centers use an open room with several stretchers where they go from patient to patient. We don't: we have one room for the first visit and two rooms for adjustments, so you never share a room with another patient. Follow-up adjustments take 15 to 20 minutes, and if you need more time, you get it.",
       },
       {
         q: 'What does a typical chiropractic session look like?',

@@ -21,7 +21,7 @@ Searching for "the best chiropractors in Valencia" brings up lists, directories 
 | Price | The price given up front, in writing, without having to pay for a block of sessions in advance | First visit €70; nothing to pay when booking. [Price details](/en/blog/how-much-does-a-chiropractor-cost/) |
 | Sessions | How long they last, and private or shared room | 15 to 20 minutes, in a private room just for you |
 | Languages | If you need them | English, Spanish and French |
-| Hours | That they fit your week | Tuesday to Thursday, 9:00–13:00 and 15:00–20:00 |
+| Hours | That they fit your week | Monday 15:00–20:00; Tuesday 9:00–14:00 and 15:00–20:00; Wednesday and Thursday 9:30–13:00 and 15:00–20:00 |
 | Reviews | Plenty, recent, and describing real cases | 4.9 out of 5 on Google from 150+ reviews. [Read them here](/en/reviews/) |
 | Location | Easy for you to get to | Carrer dels Vivons 29, between Russafa and L'Eixample, near Xàtiva metro |
 

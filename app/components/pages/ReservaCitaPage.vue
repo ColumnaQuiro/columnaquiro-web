@@ -40,7 +40,7 @@ const content = {
     seoTitle: 'Reserva tu visita personalizada',
     seoDescription:
       'Reserva tu primera visita quiropráctica en ColumnaQuiro, València: 70 € con evaluación completa y primer ajuste. No pagas nada al reservar. Elige fecha y hora.',
-    chips: ['70 € · evaluación completa + primer ajuste', 'No pagas al reservar', 'Mar–Jue · 9–13 h · 15–20 h'],
+    chips: ['70 € · evaluación completa + primer ajuste', 'No pagas al reservar', 'Lun–Jue · hasta las 20 h'],
     loading: 'Cargando el calendario…',
     pickTitle: 'Elige fecha y hora',
     noSlot: '¿No encuentras hueco o prefieres hablar con nosotras?',
@@ -71,7 +71,7 @@ const content = {
     seoTitle: 'Book your personalized appointment',
     seoDescription:
       'Book your first chiropractic visit at ColumnaQuiro, Valencia: €70 with a full assessment and first adjustment. Nothing to pay when booking. Choose a date and time.',
-    chips: ['€70 · full assessment + first adjustment', 'Nothing to pay when booking', 'Tue–Thu · 9–13 h · 15–20 h'],
+    chips: ['€70 · full assessment + first adjustment', 'Nothing to pay when booking', 'Mon–Thu · until 20:00'],
     loading: 'Loading the calendar…',
     pickTitle: 'Choose a date and time',
     noSlot: 'No slot that suits you, or rather talk to us first?',
